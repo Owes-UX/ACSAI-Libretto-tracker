@@ -10,9 +10,9 @@ const LOCAL_KEY="acsai_offline_v1";     // storage key used by offline mode
 const CACHE_PREFIX="acsai_cache_";      // per-user local copy used by online mode
 
 // ── LEGAL DETAILS: fill these in before launch (shown in the privacy policy and terms)
-const OWNER_NAME="";      // e.g. your full name
-const CONTACT_EMAIL="";   // an email address people can write to about their data
-const HOSTING_REGION="";  // your Supabase project's region, e.g. "EU (Frankfurt)"
+const OWNER_NAME="Owes Mehboob";      // e.g. your full name
+const CONTACT_EMAIL="owesmehboob05@gmail.com";   // an email address people can write to about their data
+const HOSTING_REGION="EU";  // your Supabase project's region, e.g. "EU (Frankfurt)"
 const LEGAL_UPDATED="22 November 2026";
 
 let sb=null;
