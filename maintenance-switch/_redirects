@@ -1,0 +1,9 @@
+# MAINTENANCE MODE
+# ON:  copy this file into the site folder, then upload the site folder to Netlify again.
+# OFF: delete _redirects from the site folder, then upload the site folder again.
+#
+# The app lives at a single address, so only that address is switched to the
+# maintenance page. Its files (app.js, fonts) keep working, and any address that
+# does not exist still shows 404.html. The ! makes the rule win over index.html.
+/             /maintenance.html   200!
+/index.html   /maintenance.html   200!

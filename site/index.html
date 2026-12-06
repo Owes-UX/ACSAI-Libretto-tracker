@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="ACSAI"/>
+<title>ACSAI Grade Tracker</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238E1F2B'/%3E%3Cpath d='M32 13 L49 51 H41.5 L38 42.5 H26 L22.5 51 H15 Z M28.4 36.5 H35.6 L32 27.5 Z' fill='white' fill-rule='evenodd'/%3E%3C/svg%3E"/>
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAHy0lEQVR42u2dyVMUVxjA32wsM8O+7+vAsChuiIriBjrIMCjkkEOuqco/kUMql5zMMYfccskph6AiLoAWBqPGLUmpgCxCoUQFN2QdZnKzLKUUXs/S3fP7nZgqvu6G+s373nv99deGkwVVAmAtjPwLADkAOQA5ADkAOQA5ADkAOQA5ADkAkAOQA5ADkAOQA5ADkAOQA5ADkAMAOQA5ADkAOQA5ADkAOQA5ADkAOQCQA5ADkAOQA5ADkAOQA5ADkAOQA5ADADkAOQA5ADkAOQA5QCOYI+TvrP6yo+mH7wJyKJ939eddh+afzzBy6ITKdk/A/mVmk7OthbSiExLycnJqtwVStQ4PcuiEio42YTAE8IBplc5UZxly6EKOE62Bz1MRMHjoX46c2m2JBXkBP6zzuNtgMiKHxoeN9qB8xW1pqQX76pFDyyv16OgytytYK6Av2pBDw5Q0HYyOs2vx4MgRgnWKJ6jDkqPlKHJoEmtqSmHD3qCeorKjDTm0OWwEf0GRU7stIT8XObRHaCaMle0e5NAYaRXlodnErGj3BHb7FTl0MmwIIRLycwN74wY5govBZAzljVO9ZhZ9ylG4f681NSVkpytzHzVHRyOHVqo3QrrCjLLbS44cQg4NEB1nL246EGod9XiTVodylLU2Sw/yzx8MywUW7Ku3paUih24rAhdfve799nv5KfBxN3KomsSCvOwdW+ViR871TN249Wpyiq10fcqhpHpj8FSXEGLo9Fm58FSnI63SiRxqxWCQlmN+ZnZi4JoQYvBUNxUeOpQjp3Z7Ql6OXOxw13n/qk8I8ezegxej43IHcba1GM0m5FDlVLRDSU7pfu9nycxiTUkuaKhHDtVhjokuazkiFzs3/XTqxs13H4dOd1PhoSs5So4cjrJLFu0NnekWfv+7jzPDIzODw/K1g/FxyKEuqhRMBgc7z36UZSQziykqqtzdjBwqwpaell+/Wy721eTU9N1/PpRDQWap0MtWulEvz7TJVwSuubHxcnzi6b/35A6YvX1LYmE+cqhHDk8Ac4rywUMfFR56kCO9ujLV6ZCLnR0Ze3Z/cO0RRcFuWEV7qw5qB40R3nvjExPP11OPn9y+K3fY+Nyc3J3bkSPcf4DZVN52TDp86JOrEiWDhw42PDQvR+GBfdaUZLnYZ/cHZ0fGPrn/cc7v88kd3NFyxBwTjRyazSmdn9nMmPvv6eO/bskdPMpmKz3aiBxhIyYhvrjxgHxOWcfd+Ui+SattOcrcLlNUlFzs9J2/11PX8+5urQT59bvsGenIob0nl9Y5JMzPzE5evSZ3CoPR6DzhRo4wkFhUkLW1RjLY7x86s958EbG7YUYtV2/IDxtTN27OTT9d5y8/7L7o83rlTpRSVppeXYkcItQVgQpG7M+uU95n8eWrR/0DEbjhoVU5cut2xOdkS6aUVd9Q1/kNrmvkM4uz7ZjRbEYObUxFJwauLcy+2FDIw3O9q8vLcqeLTU4qOrgPOUKEOTbG0dyk8BGEDbE8Nzd++YpQWbtL5FgDh6sxymaTi11dWXnYfTHY05QPKG48EJMQjxwiJE8uyeeUR5f/WHr9RiJwtOeSd2FR7qQmi6W8tRk5go49Mz2/vk4+p8hOLVfmF0Z7L0fUVrpRi13uDUbJy/YuLo1c6A1G8cdnydyyOamoEDnU+wqEsd7LK2/npcPH+/qX376NnMJjjcmRsbkqpaw0LF99IYR3aWn0Qp+CrXSN1Q6aI+ptXO6ffgzjxcdlZ+Xtqp28ep2RIxgVgeZyzzEhaICJHB9RdLAhNjlJ03I4XE0Wayxy8H6TNbDYrKWuRuQIMDGJCUWHGoTgJabI8RHlnmMmi0UHcuTtqbNnZSAHjT7FmrWDFcdbkSNgJBUXZtZsEoIORMih90ZsyaXFGTXVyBGgcfhEqxB00kWOj2dwu3fGZWXqTA6nRwO1g8aIfWtwmFfmSYlFh/YjhyIs1lglFYFC1U3MPMihCEezlvabN0ThwYaYpETkIKcILdYOqnpOZM/KyNu9Uzp84srV3776OthZ75ub/ebYGMnM0tF295dfGTmk1nsnPNIVgUKIB51dwb7ClfmF0R75wtKMmurk0mLkCHVdnfQjCCL4T8FoZbdUvXJk1mxKLimSDh+/dEXuEYSNMtbXvzw3p+Cd6q1KRscIlUPhlrnCctENDFHLyyPn+xTNq/bUIccGZ/Jul3S4d2Fx9GJfyK5WoYiq3UpXqRxFh/cr2QMY6bm0Mr8Qsqt91D+w+OKldHipq9FisyJHiKZpg793hfJqfV7vsILJr8Ua63A1IYdYd88C+YrApTeKnogXko0Ju/W3ZjGqsyJQyR3Lh90XpHtpSDN59frbZ8+FkjvP2VnIEfQJmpJeCdL4fb7hDXYLEoHrYhUpciSXFmdsrpIOn5+ZnRj4MyxXrnTNor7WYUY99QgUynrKKuTxzTtvnkwLJXWyWzYjRxArAgc7u8J29X6/0mmpykpl1SVHfn2dPVO+H/SbJ9NTf90O4/UrzCzlbpeqns0xnCyoEgD6f5c9IAcgByAHIAcgByAHIAcgBwByAHIAcgByAHIAcgByAHIAcgByACAHIAcgByAHIAcgByAHIAcgByAHAHIAcgByAHIAcgByAHIAcgByAHIAcgAgByAHIAcgByAHIAcgByAH6Jn/AeiQAXYdr24FAAAAAElFTkSuQmCC"/>
+<meta name="description" content="Unofficial grade tracker for Sapienza ACSAI students: weighted average, projected graduation grade and progress by year."/>
+<link rel="preload" href="fonts/SchibstedGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Schibsted Grotesk';src:url('fonts/SchibstedGrotesk-Variable.woff2') format('woff2');font-weight:400 900;font-style:normal;font-display:swap;}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+body{font-family:'Schibsted Grotesk',system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.45;color:var(--text,#15171A);overscroll-behavior:none;transition:background-color 0.2s ease-out;-webkit-font-smoothing:antialiased;}
+.display{letter-spacing:-0.01em;}
+h1,h2,h3{text-wrap:balance;}
+p,li{text-wrap:pretty;}
+::selection{background:var(--sel,rgba(142,31,43,0.18));color:inherit;}
+input,textarea{caret-color:var(--red,#8E1F2B);}
+::placeholder{color:var(--muted,#565D69);opacity:1;}
+html{accent-color:var(--red,#8E1F2B);scrollbar-color:var(--muted,#565D69) transparent;}
+a{text-underline-offset:3px;}
+input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+input[type=number]{-moz-appearance:textfield;}
+input[type=range]{-webkit-appearance:none;appearance:none;height:6px;border-radius:3px;outline:none;cursor:pointer;background:var(--range,#D3D7DD);}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;cursor:pointer;background:var(--red,#8E1F2B);box-shadow:0 1px 3px rgba(0,0,0,0.25);}
+:root{--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-drawer:cubic-bezier(0.32,0.72,0,1);}
+button{transition:transform 0.16s var(--ease-out),opacity 0.16s var(--ease-out);touch-action:manipulation;font-family:inherit;}
+button:active{transform:scale(0.97);}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--focus,#8E1F2B);outline-offset:2px;}
+@media (hover:hover) and (pointer:fine){button:hover{opacity:0.88;}}
+@keyframes spin{to{transform:rotate(360deg);}}
+@keyframes slideUp{from{transform:translateY(100%);opacity:0;}to{transform:translateY(0);opacity:1;}}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+@keyframes popIn{from{transform:scale(0.96);opacity:0;}to{transform:scale(1);opacity:1;}}
+@keyframes toastIn{from{transform:translate(-50%,20px);opacity:0;}to{transform:translate(-50%,0);opacity:1;}}
+.modal-backdrop{animation:fadeIn 0.2s var(--ease-out);}
+.modal-sheet{animation:slideUp 0.3s var(--ease-drawer);}
+.pop{animation:popIn 0.2s var(--ease-out);}
+.toast-anim{animation:toastIn 0.25s var(--ease-out);}
+@media (prefers-reduced-motion: reduce){*{animation-duration:0.01ms!important;transition-duration:0.01ms!important;}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<noscript><p style="padding:24px;font-family:system-ui">ACSAI Grade Tracker needs JavaScript to run.</p></noscript>
+<script src="vendor/supabase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

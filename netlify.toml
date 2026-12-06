@@ -1,0 +1,8 @@
+# Netlify reads this file at deploy time.
+# There is no build step: the site is plain files served from the site/ folder.
+[build]
+  publish = "site"
+  command = ""
+
+# Security headers also live in site/_headers, which Netlify applies automatically.
+# They are kept there so the site works the same when dragged-and-dropped.
